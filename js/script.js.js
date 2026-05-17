@@ -1,6 +1,6 @@
 // KONFIGURASI APLIKASI
-const IS_PREVIEW = true; // Jangan lupa ubah menjadi false saat deploy
-const GAS_URL = "URL_DEPLOY_GAS_ANDA_DISINI";
+const IS_PREVIEW = false; // Jangan lupa ubah menjadi false saat deploy
+const GAS_URL = "https://script.google.com/macros/s/AKfycbzcn3n4bLkvzVUiQnHbkx1dLdqfVBWSDm_BNSlS6t0ujjjNLgctHYo2yPRRNM4PvC7n0w/exec";
 
 // View Management
 function showView(viewId) {
